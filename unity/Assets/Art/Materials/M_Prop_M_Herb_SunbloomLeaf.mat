@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Prop_M_Herb_SunbloomLeaf
+  m_Shader: {fileID: 4800000, guid: d13eddef5f765524a8c49f03c61d57f7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AmbientBoost: 1
+    - _BumpScale: 1
+    - _CelSmoothness: 0.24
+    - _DiffuseWrap: 0.24
+    - _FresnelPower: 2.6
+    - _HeightGradStrength: 0.14
+    - _HueShiftRange: 0.42
+    - _HueShiftSpeed: 0.35
+    - _MacroNoiseScale: 1.65
+    - _MacroNoiseStrength: 0.08
+    - _Metallic: 0
+    - _MutationAmount: 0.14
+    - _PulseAmplitude: 0.025
+    - _PulseSpeed: 3.2
+    - _RimIntensity: 0.07
+    - _RimPower: 3.6
+    - _Shininess: 8
+    - _SpecularIntensity: 0.05
+    - _UsePackedMetallic: 0
+    - _WindStrength: 0.035
+    m_Colors:
+    - _BaseColor: {r: 0.26, g: 0.58, b: 0.22, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 0}
+    - _MutatedGlowColor: {r: 0.85, g: 0.78, b: 0.26, a: 1}
+    - _RimColor: {r: 0.34999996, g: 0.8, b: 0.78, a: 1}
+    - _ShadowTint: {r: 0.37999994, g: 0.43999997, b: 0.62, a: 1}
+    - _SpecularColor: {r: 1, g: 0.96, b: 0.88, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

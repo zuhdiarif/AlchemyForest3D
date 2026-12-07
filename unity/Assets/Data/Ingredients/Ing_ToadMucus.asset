@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bc7d6280332b514c925fec63b0771aa, type: 3}
+  m_Name: Ing_ToadMucus
+  m_EditorClassIdentifier: AlchemyForest.Data::AlchemyForest.Data.IngredientDefinitionSO
+  Id: ToadMucus
+  DisplayName: Enchanted Toad Mucus
+  IsSolvent: 0
+  ActiveEssences:
+  - 0
+  - 6
+  - 4
+  - 8
+  - 10
+  - 10
+  - 14
+  - 28
+  HiddenEssences:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 8
+  - 0
+  - 14
+  - 20
+  BaseCoherence: 64
+  BaseEntropy: 34
+  BasePhaseAngle: 108
+  PreferredForm: 1
+  Tags:
+  - MonsterLoot
+  - Amphibian

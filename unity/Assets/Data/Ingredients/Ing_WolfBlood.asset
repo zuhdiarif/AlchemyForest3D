@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bc7d6280332b514c925fec63b0771aa, type: 3}
+  m_Name: Ing_WolfBlood
+  m_EditorClassIdentifier: AlchemyForest.Data::AlchemyForest.Data.IngredientDefinitionSO
+  Id: WolfBlood
+  DisplayName: Shadow Wolf Blood
+  IsSolvent: 1
+  ActiveEssences:
+  - 6
+  - 0
+  - 0
+  - 6
+  - 0
+  - 4
+  - 32
+  - 6
+  HiddenEssences:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 8
+  - 0
+  - 18
+  - 10
+  BaseCoherence: 48
+  BaseEntropy: 42
+  BasePhaseAngle: 80
+  PreferredForm: 1
+  Tags:
+  - WolfBlood
+  - Feral
+  - Solvent

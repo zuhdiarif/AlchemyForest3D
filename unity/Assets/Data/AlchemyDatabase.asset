@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f7f8307bbe0464b845c40db2521c99, type: 3}
+  m_Name: AlchemyDatabase
+  m_EditorClassIdentifier: AlchemyForest.Data::AlchemyForest.Data.AlchemyDatabaseSO
+  Ingredients:
+  - {fileID: 11400000, guid: ae70e3abc73e5dc418478f209f4dbaab, type: 2}
+  - {fileID: 11400000, guid: 17602f4a8db35d349bc0b2c9fa8635e0, type: 2}
+  - {fileID: 11400000, guid: 4e56d251d08d66e40b6ccdccc00ffc6f, type: 2}
+  - {fileID: 11400000, guid: b3155396fd9517f4d876e57d08e16c2f, type: 2}
+  - {fileID: 11400000, guid: 1c9f166f9cf87db488e33e0d2311263a, type: 2}
+  - {fileID: 11400000, guid: 4c119311c9bddfc4c999087973ea921d, type: 2}
+  - {fileID: 11400000, guid: 637b49479314baa42831075bc953a806, type: 2}
+  - {fileID: 11400000, guid: edb9c3a40a6990a449c215167596acbc, type: 2}
+  - {fileID: 11400000, guid: 4a8c0246faf854b44a4cb3e6b841b49f, type: 2}
+  - {fileID: 11400000, guid: e816a17644f20cb46abe5b4320023b68, type: 2}
+  - {fileID: 11400000, guid: 5fb35dfc9077fb240bb61fc2cbd32764, type: 2}
+  - {fileID: 11400000, guid: e5efbe40d2bdcb64d8ebf1a2fc9de5ee, type: 2}
+  - {fileID: 11400000, guid: 51ebd5cf9035e4744b963954d476a1cc, type: 2}
+  - {fileID: 11400000, guid: fd1d3ab30dbbcd14f8cd23ee7c7f540a, type: 2}
+  - {fileID: 11400000, guid: b5a48d966c4ef014daa5d28e04f068d9, type: 2}
+  - {fileID: 11400000, guid: 8c8cf81590f099a419b478b2f617f681, type: 2}
+  - {fileID: 11400000, guid: 8ea4ab5f0f8a71f459f678d15ddfd81e, type: 2}
+  - {fileID: 11400000, guid: a445df0c36b69ac449720a9a2c7109cc, type: 2}
+  - {fileID: 11400000, guid: d1460ef4158c970449e142619cefbd9b, type: 2}
+  - {fileID: 11400000, guid: a4e6d9241ac1c534c8cf0f1f32fb6657, type: 2}
+  - {fileID: 11400000, guid: 252bfa0f67fe9c646a7bc654d092b4e7, type: 2}
+  ExtraCompoundRules: []
+  StarterContracts:
+  - {fileID: 11400000, guid: 128e2f08346f4d44f88fadc488ac8381, type: 2}
+  - {fileID: 11400000, guid: 231d52f9579dff9458e69673c4d7c4ce, type: 2}
+  - {fileID: 11400000, guid: df0a268b68d98484ebea66d88198d4ff, type: 2}
+  - {fileID: 11400000, guid: 90ea9c0f5318afa468f712575d9ea958, type: 2}
+  ShopItems:
+  - {fileID: 11400000, guid: d085d1e22d7767a4bb52475bfb8367de, type: 2}
+  - {fileID: 11400000, guid: c1a2de4237bd55a4b8dfc8f111c45618, type: 2}
+  - {fileID: 11400000, guid: a7bc984e89fa6484b9043779a4599f13, type: 2}
+  - {fileID: 11400000, guid: efeb461ee12a9d0478e7ce5fe53b89ac, type: 2}
+  - {fileID: 11400000, guid: e34435ab26cbb33429a12edacfa5e0ba, type: 2}
+  - {fileID: 11400000, guid: b6cf7fad41a56584fba356bd56c820ed, type: 2}
+  - {fileID: 11400000, guid: 0ba2b7d5e68b14c42ab5daab792530bf, type: 2}
+  - {fileID: 11400000, guid: 9a3477a4f4bcd63498b417393b79e080, type: 2}
+  - {fileID: 11400000, guid: e5a9f3437a1647645b7b9f71ef17b378, type: 2}
+  - {fileID: 11400000, guid: 9f19fcfbd4081c046bd61dabaaa49634, type: 2}

@@ -1,0 +1,21 @@
+{
+  "name": "AlchemyForest.Tests.EditMode",
+  "rootNamespace": "AlchemyForest.Tests.EditMode",
+  "references": [
+    "AlchemyForest.Core",
+    "AlchemyForest.Data",
+    "AlchemyForest.Gameplay",
+    "AlchemyForest.Procedural"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

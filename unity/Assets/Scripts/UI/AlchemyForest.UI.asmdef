@@ -1,0 +1,21 @@
+{
+  "name": "AlchemyForest.UI",
+  "rootNamespace": "AlchemyForest.UI",
+  "references": [
+    "AlchemyForest.Core",
+    "AlchemyForest.Data",
+    "AlchemyForest.Gameplay",
+    "AlchemyForest.Procedural",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

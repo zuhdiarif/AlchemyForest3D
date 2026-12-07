@@ -1,0 +1,19 @@
+{
+  "name": "AlchemyForest.Gameplay",
+  "rootNamespace": "AlchemyForest.Gameplay",
+  "references": [
+    "AlchemyForest.Core",
+    "AlchemyForest.Data",
+    "AlchemyForest.Procedural",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
